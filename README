@@ -1,0 +1,75 @@
+#  MongoDB PLP_Bookstore Project
+
+This project demonstrates how to use MongoDB with Node.js to manage a bookstore database. It includes scripts for inserting sample data, performing CRUD operations, running advanced queries, aggregation pipelines, and indexing for performance optimization.
+
+---
+
+##  Prerequisites
+
+- Node.js installed (`node -v`)
+- MongoDB installed and running locally (`mongod`)
+- MongoDB Shell (`mongosh`) or MongoDB Compass
+- Project folder named `MERN1` containing all scripts
+
+---
+
+## Project Structure
+MERN1/ 
+├── insert_books.js 
+├── advanced_queries.js 
+├── aggregation_pipeline.js 
+├── index_demo.js 
+├── queries.js 
+├── books_screenshot.png 
+└── README.md
+
+
+---
+
+## How to Run Scripts
+
+### 1. Insert Sample Book Data
+```bash
+node insert_books.js
+
+Run Avanced Queries
+node advanced_queries.js
+
+Run Aggregation Pipelines
+node aggregation_pipeline.js
+
+Run All Queries in One Script
+node queries.js
+
+Interact with MongoDB via Compass
+Connect to Local MongoDB
+Open MongoDB Compass
+
+Connect to: mongodb://localhost:27017
+
+Select the plp_bookstore database
+
+Open the books collection
+
+Screenshot of MongoDB Compass
+Below is a screenshot showing the books collection inside the plp_bookstore database, as viewed in MongoDB Compass:
+![MongoDB Compass Screenshot](./books-screen8.png)
+
+
+
+
+This confirms that sample data has been successfully inserted and is visible in the Compass UI.
+
+Book Document Structure
+
+Each document in the books collection includes:
+
+title (string)
+author (string)
+genre (string)
+price (number)
+inStock (boolean)
+published_year (number)
+
+
+
